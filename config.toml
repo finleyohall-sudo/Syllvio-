@@ -1,0 +1,27 @@
+project_id = "recall-gcse"
+
+# Each private function validates the bearer token with Supabase Auth.
+# Webhooks verify their own provider credentials.
+[functions.stripe-webhook]
+verify_jwt = false
+
+[functions.create-checkout-session]
+verify_jwt = false
+
+[functions.create-billing-portal]
+verify_jwt = false
+
+[functions.generate-cards]
+verify_jwt = false
+
+[functions.mark-answer]
+verify_jwt = false
+
+[functions.sync-apple-subscription]
+verify_jwt = false
+
+[functions.revenuecat-webhook]
+verify_jwt = false
+
+[functions.delete-account]
+verify_jwt = false

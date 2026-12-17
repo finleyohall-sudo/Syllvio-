@@ -1,0 +1,10 @@
+supabase/private/
+supabase/.temp/
+supabase/.branches/
+supabase/functions/.env
+.env
+.env.*
+!.env.example
+node_modules/
+*.zip
+web-public/
